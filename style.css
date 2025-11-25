@@ -1,0 +1,253 @@
+body{
+    
+font-family: "Montserrat", sans-serif;
+
+}
+
+*{
+    padding: 0;
+    margin: 0;
+}
+
+.navbar{
+    background-color: white;
+    color: black;
+    height: 100px;
+    display: flex; 
+    padding-left:50px; 
+    justify-content: space-between;
+    align-items: center;
+    -webkit-box-shadow: 2px 4px 30px -11px rgba(66, 68, 90, 1);
+-moz-box-shadow: 2px 4px 30px -11px rgba(66, 68, 90, 1);
+box-shadow: 2px 4px 30px -11px rgba(66, 68, 90, 1);
+ 
+}
+.nav-logo{
+    display: flex;
+    align-items: center;
+}
+
+.nav-logo img{
+    width:60px;
+    height: 60px;
+}
+.left-side {
+    display: flex;
+    gap: 30px;
+}
+
+.left-selection{
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        font-size: 15px;
+}
+.left-selection div:hover{
+    color: #00754a;
+}
+.right-side div{
+    font-family: arial;
+    display: flex;
+    gap: 10px;
+    margin-right: 30px;
+    align-items: center;
+
+}
+.sign-in,
+.join-now{
+    border: 1px solid black;
+    padding-left: 12px;
+    padding-right: 12px;
+    padding-top: 6px;
+    padding-bottom: 6px;
+    border-radius: 35px;
+
+}
+.join-now{
+    background-color: black;
+    color: white;
+}
+.start-an-order{
+    background-color:#00754a;
+    height: 100px;
+    width: 95%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+    color: white;
+    gap: 15px;
+}
+.border-box{
+    border: 2px solid white;
+    border-radius: 20px;
+    padding-left: 12px;
+    padding-right: 12px;
+    padding-top: 6px;
+    padding-bottom: 6px;
+}
+.container{
+    background-color: #9e0025;
+    height: 550px;
+    width: 95%;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+.product-left  {
+
+    width: 50%;
+    justify-content:center;
+}
+.product-left img{
+    display: flex;
+     width:100%;
+     height: 100%;
+    justify-content:center;
+
+}
+.product-dis-right{
+    display: flex;
+    align-items: center;
+    color: white;
+
+}
+.product-dis-right p{
+    width:400px;
+    padding: 50px;
+    padding-top: 20px;
+}
+.product-dis-right div{
+    position: relative;
+    right: 100px;
+}
+.product-button{
+    color: #00754a ;
+    border: white solid 2px;
+    border-radius: 30px;
+    padding-left: 12px;
+    padding-right: 12px;
+    padding-bottom: 12px;
+    padding-top: 12px;
+    background-color: white;
+}
+
+.container-2{
+    background-color: #aa1d38;
+     height: 400px;
+    width: 95%;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+
+}
+.product-right{
+    width: 50%;
+    justify-content:center;
+
+}
+.product-right img{
+     display: flex;
+     width:100%;
+     height: 100%;
+    justify-content:center;
+    position: relative;
+    left: 730px;
+}
+.product-dis-left{
+    position: relative;
+    right: 700px;
+    top: 80px;
+    align-items: center;
+    color: white;
+
+}
+.product-dis-left p{
+    width: 500px;
+    padding: 50px;
+}
+.container-3{
+     background-color: #006241;
+    height: 550px;
+    width: 95%;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+
+}
+.container-4{
+    background-color: #aa1d38 ;
+    height: 550px;
+    width: 95%;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+
+}
+.product-dis-left-big{
+    position: relative;
+    right: 850px;
+    top: 150px;
+    align-items: center;
+    color: white;
+
+}
+.product-dis-left-big p{
+    width: 400px;
+    padding: 50px;
+}
+.container-5{
+    background-color: #006241;
+     height: 400px;
+    width: 95%;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+.web-dis p{
+    width: 50%;
+    margin-top: 80px;
+    display:flex ;
+    text-align: center;
+    position: relative;
+    left: 25%;
+}
+.about-footer{
+    height: 450px;
+    margin-top: 70px;
+    -webkit-box-shadow: 2px 4px 30px -11px rgba(66, 68, 90, 1);
+-moz-box-shadow: 2px 4px 30px -11px rgba(66, 68, 90, 1);
+box-shadow: 2px 4px 30px -11px rgba(66, 68, 90, 1);
+}
+.about-details{
+    display: flex;
+    font-size: 12px;
+}
+.about-details ul a {
+    display: flex;
+    padding: 15px;
+    margin-left: 15px;
+    color: gray;
+}
+.about-details p{
+    margin-right: 15px;
+    margin-left: 25px;
+    font-size: 20px;
+    
+}
+ul{
+    margin-top: 30px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
